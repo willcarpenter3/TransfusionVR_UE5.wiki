@@ -1,6 +1,8 @@
+# List of Existing Editor Commands
+
 This is a list of commands that can be utilized in editor for the purpose of debugging. Access this command line by pressing the ~ key in the top left of your keyboard, and type any of these commands
 
-## Content>Transfusion>Blueprints>Globals>VRGameMode
+**Location:** `Content>Transfusion>Blueprints>Globals>VRGameMode`
 
 * `Editor_StartArenaMatch`
     * When in a level with a LevelManager class, calls the start game event on that class
